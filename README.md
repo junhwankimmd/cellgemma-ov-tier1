@@ -5,8 +5,9 @@ on one of the nine cross-study held-out clinical cohorts named in Table A.1 of t
 CellGemma technical report.
 
 The headline: **the malignant compartment reproduces the published TISCH2 cross-study
-figure; every other compartment is at or below zero.** Full numbers and discussion in
-the Hugging Face thread linked at the bottom.
+figure; every other compartment is at or below zero.**
+
+Discussion thread: [google/cellgemma-e4b #39](https://huggingface.co/google/cellgemma-e4b/discussions/39)
 
 ## Why this cohort
 
@@ -135,6 +136,7 @@ original terms for reproducibility.
 
 ## Related community threads
 
+- [#39](https://huggingface.co/google/cellgemma-e4b/discussions/39) — these results
 - [#36](https://huggingface.co/google/cellgemma-e4b/discussions/36) — how a TISCH2 condition is defined; these numbers' interpretation depends on the answer
 - [#28](https://huggingface.co/google/cellgemma-e4b/discussions/28) — the decoder's silent fallback to `mean_delta_global`, documented first
 - [#23](https://huggingface.co/google/cellgemma-e4b/discussions/23) — generation collapse and output length as a diagnostic
